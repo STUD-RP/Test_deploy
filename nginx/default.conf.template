@@ -1,6 +1,7 @@
 server {
     listen 0.0.0.0:${PORT};
     root /usr/share/nginx/html;
+    add_header Cache-Control "no-cache";
 
     location = /health {
         default_type application/json;
