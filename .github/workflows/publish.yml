@@ -1,0 +1,13 @@
+name: publish
+on:
+  push:
+    branches: [main]
+
+jobs:
+  web:
+    uses: STUD-RP/STUD-INFRA/.github/workflows/docker-publish.yml@main
+    permissions:
+      contents: read
+      packages: write
+    with:
+      image: calculator-web
